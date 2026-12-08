@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-08T06:28:57.146085+00:00",
+  "keywords": [
+    "data engineer",
+    "senior data engineer",
+    "lead data engineer",
+    "principal data engineer"
+  ],
+  "where": "All Sydney NSW",
+  "endpoint": "https://www.seek.com.au/api/jobsearch/v5/search",
+  "files": [
+    "bronze/seek/2026-12-08/data-engineer_page1.json",
+    "bronze/seek/2026-12-08/data-engineer_page2.json",
+    "bronze/seek/2026-12-08/data-engineer_page3.json",
+    "bronze/seek/2026-12-08/data-engineer_page4.json",
+    "bronze/seek/2026-12-08/data-engineer_page5.json",
+    "bronze/seek/2026-12-08/senior-data-engineer_page1.json",
+    "bronze/seek/2026-12-08/principal-data-engineer_page1.json",
+    "bronze/seek/2026-12-08/principal-data-engineer_page2.json",
+    "bronze/seek/2026-12-08/principal-data-engineer_page3.json",
+    "bronze/seek/2026-12-08/principal-data-engineer_page4.json",
+    "bronze/seek/2026-12-08/principal-data-engineer_page5.json"
+  ],
+  "errors": [
+    {
+      "keyword": "senior data engineer",
+      "page": 2,
+      "error": "HTTP 500, content-type='application/json; charset=utf-8' (saved full response to _failure_senior-data-engineer_page2_jobsearch-v5-search.txt). This usually means the endpoint changed, requires different params/headers, or is blocking this runner's IP."
+    },
+    {
+      "keyword": "lead data engineer",
+      "page": 1,
+      "error": "HTTP 500, content-type='application/json; charset=utf-8' (saved full response to _failure_lead-data-engineer_page1_jobsearch-v5-search.txt). This usually means the endpoint changed, requires different params/headers, or is blocking this runner's IP."
+    }
+  ]
+}
