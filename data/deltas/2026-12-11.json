@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11",
+  "from_id": "seek-sydney-de-market-2026-11-13",
+  "to_id": "seek-sydney-de-market-2026-12-11",
+  "totals": {
+    "ads": {
+      "from": 65,
+      "to": 56,
+      "change": -9
+    },
+    "senior_plus": {
+      "from": 38,
+      "to": 34,
+      "change": -4
+    },
+    "mid_junior": {
+      "from": 27,
+      "to": 22,
+      "change": -5
+    }
+  },
+  "work_type": {
+    "contract_pct": {
+      "from": 31,
+      "to": 36,
+      "change": 5
+    }
+  },
+  "by_cloud": [
+    {
+      "cloud": "AWS",
+      "from": 10,
+      "to": 7,
+      "change": -3
+    },
+    {
+      "cloud": "Azure",
+      "from": 9,
+      "to": 9,
+      "change": 0
+    },
+    {
+      "cloud": "GCP",
+      "from": 3,
+      "to": 6,
+      "change": 3
+    },
+    {
+      "cloud": "No cloud named",
+      "from": 45,
+      "to": 38,
+      "change": -7
+    }
+  ],
+  "level": [
+    {
+      "level": "Junior",
+      "from": 2,
+      "to": 2,
+      "change": 0
+    },
+    {
+      "level": "Mid",
+      "from": 25,
+      "to": 20,
+      "change": -5
+    },
+    {
+      "level": "Principal/Manager",
+      "from": 4,
+      "to": 5,
+      "change": 1
+    },
+    {
+      "level": "Senior",
+      "from": 34,
+      "to": 29,
+      "change": -5
+    }
+  ]
+}
