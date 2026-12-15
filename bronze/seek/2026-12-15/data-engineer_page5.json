@@ -1,0 +1,1989 @@
+{
+  "data": [
+    {
+      "advertiser": {
+        "id": "63891754",
+        "description": "JL Recruitment"
+      },
+      "bulletPoints": [],
+      "branding": {},
+      "classifications": [
+        {
+          "classification": {
+            "id": "1223",
+            "description": "Science & Technology"
+          },
+          "subclassification": {
+            "id": "6222",
+            "description": "Mathematics, Statistics & Information Sciences"
+          }
+        }
+      ],
+      "companyName": "JL Recruitment",
+      "companyProfileStructuredDataId": 3743534,
+      "displayType": "standard",
+      "employer": {
+        "id": "3743534",
+        "name": "JL Recruitment"
+      },
+      "id": "96487075",
+      "isFeatured": false,
+      "listingDate": "2026-12-15T08:23:23Z",
+      "listingDateDisplay": "6h ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-scientist",
+      "salaryLabel": "$175,000 \u2013 $190,000 per year",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96487075",
+        "section": "MAIN",
+        "sectionRank": 89,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EARLY_APPLICANT",
+          "label": "Be an early applicant"
+        }
+      ],
+      "teaser": "Senior Data Scientist to design, build and deploy production-grade agentic AI solutions.",
+      "title": "Senior Data Scientist (Agentic AI)",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMSIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "25309305",
+        "description": "Endeavour Energy"
+      },
+      "bulletPoints": [
+        "Plan for renewables, batteries, EVs and growing electricity demand",
+        "Combine power systems engineering with data, Python and digital tools",
+        "Help shape the network supporting NSW's transition to cleaner energy"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/48c01c82-7baf-4999-90fc-6e47fa425ea2.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1209",
+            "description": "Engineering"
+          },
+          "subclassification": {
+            "id": "6028",
+            "description": "Electrical/Electronic Engineering"
+          }
+        }
+      ],
+      "companyName": "Endeavour Energy",
+      "companyProfileStructuredDataId": 2010,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "2010",
+        "name": "Endeavour Energy",
+        "companyId": "433203",
+        "companyUrl": "https://au.seek.com/companies/endeavour-energy-433203"
+      },
+      "id": "96327089",
+      "isFeatured": false,
+      "listingDate": "2026-12-07T03:01:18Z",
+      "listingDateDisplay": "8d ago",
+      "locations": [
+        {
+          "label": "Parramatta, Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "Parramatta NSW 2150"
+            },
+            {
+              "contextualName": "All Sydney NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "engineer",
+      "salaryLabel": "From $193,470 including super",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96327089",
+        "section": "MAIN",
+        "sectionRank": 90,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "1"
+        }
+      },
+      "teaser": "Shape the future energy network through power systems planning, modelling, forecasting and data-driven engineering.",
+      "title": "Engineer \u2013 Future Energy Planning",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMiIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "63545876",
+        "description": "Hays | Technology"
+      },
+      "bulletPoints": [
+        "Enterprise Data Architecture | Shape modern data platforms, integration and info",
+        "Data Governance & Quality | Drive DAMA DMBOK standards, data security and enterp",
+        "Business Intelligence & Analytics | Lead advanced analytics, reporting and data"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/1d945e9e-b08e-4162-9da8-639c5711f3d1.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6292",
+            "description": "Management"
+          }
+        }
+      ],
+      "companyName": "Hays Recruitment",
+      "companyProfileStructuredDataId": 29,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "29",
+        "name": "Hays Recruitment"
+      },
+      "id": "96457785",
+      "isFeatured": false,
+      "listingDate": "2026-12-14T05:13:33Z",
+      "listingDateDisplay": "1d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "Head-of-Data",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96457785",
+        "section": "MAIN",
+        "sectionRank": 91,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Head of Data & Analytics | Sydney Salary: $185,000 + Superannuation | Permanent",
+      "title": "Head of Data",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMyIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "33194241",
+        "description": "PACT Group"
+      },
+      "bulletPoints": [
+        "Competitive Salary",
+        "Hybrid work: a flexible mix of Sydney CBD and work from home",
+        "Join a business with an exciting trajectory and grow your career"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/ada83f13-8748-4df4-a80b-e85e1901dc72.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6290",
+            "description": "Engineering - Software"
+          }
+        }
+      ],
+      "companyName": "Pact Group",
+      "companyProfileStructuredDataId": 341869,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "341869",
+        "name": "Pact Group",
+        "companyId": "995281",
+        "companyUrl": "https://au.seek.com/companies/pact-group-995281"
+      },
+      "id": "96482493",
+      "isFeatured": false,
+      "listingDate": "2026-12-15T05:56:12Z",
+      "listingDateDisplay": "8h ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "Coding-Specialist",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96482493",
+        "section": "MAIN",
+        "sectionRank": 92,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Viscount is seeking a hands-on AI Automation & Vibe-Coding Specialist to join the business in a newly created role.",
+      "title": "AI Automation & Vibe-Coding Specialist",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfNCIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "29939057",
+        "description": "Allura Partners"
+      },
+      "bulletPoints": [
+        "Leading fintech organisation",
+        "Sydney",
+        "Hybrid working model (must be based in Sydney)"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/5e6cec32-f3d4-4c34-8d6e-af5e2c4beb7b.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6287",
+            "description": "Developers/Programmers"
+          }
+        }
+      ],
+      "companyName": "Allura Partners",
+      "companyProfileStructuredDataId": 347567,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "347567",
+        "name": "Allura Partners"
+      },
+      "id": "95924476",
+      "isFeatured": false,
+      "listingDate": "2026-11-16T10:22:31Z",
+      "listingDateDisplay": "29d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-scientist",
+      "salaryLabel": "up to 160k plus",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "95924476",
+        "section": "MAIN",
+        "sectionRank": 93,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EXPIRES_SOON",
+          "label": "Expiring soon"
+        }
+      ],
+      "teaser": "Fast-growing fintech. Build loan-level credit models, own forecasting end to end. Up to $160k + 10% bonus.\"",
+      "title": "Credit Risk Data Scientist",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfNSIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "27372708",
+        "description": "SEEK Limited"
+      },
+      "bulletPoints": [
+        "Opportunity to impact and innovate a global team",
+        "Hybrid working",
+        "Join a high-performing team putting AI to work across APAC"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/352d75fb-926c-4ba1-8721-39a7a360ca16.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1209",
+            "description": "Engineering"
+          },
+          "subclassification": {
+            "id": "6036",
+            "description": "Process Engineering"
+          }
+        }
+      ],
+      "companyName": "SEEK",
+      "companyProfileStructuredDataId": 3987,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "3987",
+        "name": "SEEK",
+        "companyId": "432600",
+        "companyUrl": "https://au.seek.com/companies/seek-432600"
+      },
+      "id": "96473928",
+      "isFeatured": false,
+      "listingDate": "2026-12-15T01:04:10Z",
+      "listingDateDisplay": "13h ago",
+      "locations": [
+        {
+          "label": "North Sydney, Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "North Sydney NSW 2060"
+            },
+            {
+              "contextualName": "All Sydney NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "process-engineer",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96473928",
+        "section": "MAIN",
+        "sectionRank": 94,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "1"
+        }
+      },
+      "teaser": "Partner with business owners across business units to analyse, redesign and automate high-value workflows and processes.",
+      "title": "Forward Deployed AI Process Engineer",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfNiIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "21137143",
+        "description": "A2B Australia"
+      },
+      "bulletPoints": [
+        "Deliver machine learning, AI and analytics solutions that drive business outcome",
+        "Work with large-scale customer, operational and transactional data",
+        "Join a high-performing team shaping the future of mobility and payments"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/ae0f7306-0e51-05fd-2e00-21c3aed4dd1d.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1223",
+            "description": "Science & Technology"
+          },
+          "subclassification": {
+            "id": "6222",
+            "description": "Mathematics, Statistics & Information Sciences"
+          }
+        }
+      ],
+      "companyName": "A2B Australia",
+      "companyProfileStructuredDataId": 19287,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "19287",
+        "name": "A2B Australia",
+        "companyId": "814470",
+        "companyUrl": "https://au.seek.com/companies/a2b-australia-814470"
+      },
+      "id": "96194769",
+      "isFeatured": false,
+      "listingDate": "2026-11-30T03:30:32Z",
+      "listingDateDisplay": "15d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-scientist",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96194769",
+        "section": "MAIN",
+        "sectionRank": 95,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Build impactful machine learning solutions, influence business decisions and help shape the future of mobility and payments.",
+      "title": "Senior Data Scientist",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfNyIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "34089380",
+        "description": "NAVANTIA AUSTRALIA PTY LTD"
+      },
+      "bulletPoints": [
+        "Turn data into meaningful business insights",
+        "Support Australia's naval capability",
+        "Women and veterans encouraged to apply"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/9b5097b5-f3b0-1fc4-8e9a-28501266e08d.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6286",
+            "description": "Database Development & Administration"
+          }
+        }
+      ],
+      "companyName": "Navantia Australia",
+      "companyProfileStructuredDataId": 348231,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "348231",
+        "name": "Navantia Australia"
+      },
+      "id": "96459481",
+      "isFeatured": false,
+      "listingDate": "2026-12-14T06:19:17Z",
+      "listingDateDisplay": "1d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "Measurement-Coordinator",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96459481",
+        "section": "MAIN",
+        "sectionRank": 96,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "1"
+        }
+      },
+      "teaser": "Drive business performance through data and insights while supporting Australia's naval capability with Navantia Australia.",
+      "title": "Performance Measurement Coordinator",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfOCIKfQ==",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "401135233",
+        "description": "Recruitment Hive"
+      },
+      "bulletPoints": [
+        "Prototype high-quality solutions in a Federal department",
+        "Baseline clearance - Flexible work arrangements",
+        "Surry Hills, NSW - 3 days per week onsite"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/07f5a3fc-92d4-42ca-97a1-46180957d9f8.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6283",
+            "description": "Business/Systems Analysts"
+          }
+        }
+      ],
+      "companyName": "Recruitment Hive",
+      "companyProfileStructuredDataId": 346823,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "346823",
+        "name": "Recruitment Hive"
+      },
+      "id": "95905342",
+      "isFeatured": false,
+      "listingDate": "2026-11-15T23:07:33Z",
+      "listingDateDisplay": "29d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-analyst",
+      "salaryLabel": "$110 - $125 per hour (inc. super)",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "95905342",
+        "section": "MAIN",
+        "sectionRank": 97,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EXPIRES_SOON",
+          "label": "Expiring soon"
+        }
+      ],
+      "teaser": "Expertise with SQL, SAS, R, and/or Python.\nCloud data platforms - SAS Viya.\nFabric Power BI.",
+      "title": "Senior Data Analyst",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfOSIKfQ==",
+      "workTypes": [
+        "Contract/Temp"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "33771308",
+        "description": "AC3 Pty Limited"
+      },
+      "bulletPoints": [
+        "Fun, Vibrant and Collaborative team",
+        "Flexible hybrid environment. Great company Culture & Benefits",
+        "Mentorship, training and career development opportunities"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/83982d93-30a3-4800-9201-b5bef4c69db1.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6287",
+            "description": "Developers/Programmers"
+          }
+        }
+      ],
+      "companyName": "AC3",
+      "companyProfileStructuredDataId": 346680,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "346680",
+        "name": "AC3"
+      },
+      "id": "96485105",
+      "isFeatured": false,
+      "listingDate": "2026-12-15T07:25:17Z",
+      "listingDateDisplay": "7h ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "software-engineer",
+      "salaryLabel": "$110,000-$130,000 + super + bonus",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96485105",
+        "section": "MAIN",
+        "sectionRank": 98,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "4"
+        }
+      },
+      "teaser": "Excellent opportunity to join an expanding ICT Managed Services provider and design new tools to enable various teams across the business. SYD or MEL",
+      "title": "Software Engineer - Applications & Integration",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTAiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "41355415",
+        "description": "NSW Department of Customer Service"
+      },
+      "bulletPoints": [],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/f024fa4c-ca4c-47af-c3b2-b633ff8a20b4.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1210",
+            "description": "Government & Defence"
+          },
+          "subclassification": {
+            "id": "1411",
+            "description": "Government - State"
+          }
+        }
+      ],
+      "companyName": "NSW Department of Customer Service",
+      "companyProfileStructuredDataId": 6914,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "6914",
+        "name": "NSW Department of Customer Service",
+        "companyId": "753280",
+        "companyUrl": "https://au.seek.com/companies/nsw-department-of-customer-service-753280"
+      },
+      "id": "96237373",
+      "isFeatured": false,
+      "listingDate": "2026-12-01T23:42:28Z",
+      "listingDateDisplay": "13d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "enterprise-data-architect",
+      "salaryLabel": "$154231.0k - $178369.0k p.a.",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96237373",
+        "section": "MAIN",
+        "sectionRank": 99,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Lead data architecture, standards and integration patterns to deliver trusted, governed and reusable data aligned to business objectives.",
+      "title": "Principal Enterprise Data Architect",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTEiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "28245416",
+        "description": "Cognizant"
+      },
+      "bulletPoints": [
+        "Make a real impact by solving meaningful challenges for global clients",
+        "Be part of a collaborative culture where every voice is valued",
+        "Grow your career with continuous learning and development opportunities"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/56dc9488-c74f-696b-e720-50754133aed9.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6287",
+            "description": "Developers/Programmers"
+          }
+        }
+      ],
+      "companyName": "Cognizant",
+      "companyProfileStructuredDataId": 81,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "81",
+        "name": "Cognizant",
+        "companyId": "432362",
+        "companyUrl": "https://au.seek.com/companies/cognizant-432362"
+      },
+      "id": "96025338",
+      "isFeatured": false,
+      "listingDate": "2026-11-20T09:35:45Z",
+      "listingDateDisplay": "25d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-engineer",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96025338",
+        "section": "MAIN",
+        "sectionRank": 100,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EXPIRES_SOON",
+          "label": "Expiring soon"
+        }
+      ],
+      "teaser": "Join our global team! Grow your data engineering career with Informatica, cloud tech, and BFSI expertise.",
+      "title": "Data Engineer \u2013 Informatica PowerCenter/IICS",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTIiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "3490876",
+        "description": "Commonwealth Bank"
+      },
+      "bulletPoints": [
+        "Grow your potential in a culture built for learning, progress and ambition.",
+        "Belong to a vibrant community united by courage, care and commitment.",
+        "Shape what\u2019s next through work that delivers real impact at scale"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/a071179e-6899-4edd-9cb4-e0c6404ea1af.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6287",
+            "description": "Developers/Programmers"
+          }
+        }
+      ],
+      "companyName": "CommBank",
+      "companyProfileStructuredDataId": 2034,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "2034",
+        "name": "CommBank",
+        "companyId": "432306",
+        "companyUrl": "https://au.seek.com/companies/commbank-432306"
+      },
+      "id": "96456550",
+      "isFeatured": false,
+      "listingDate": "2026-12-14T04:23:46Z",
+      "listingDateDisplay": "1d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-scientist",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96456550",
+        "section": "MAIN",
+        "sectionRank": 101,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EARLY_APPLICANT",
+          "label": "Be an early applicant"
+        }
+      ],
+      "teaser": "Shape banking's future with cutting-edge Generative AI and Agentic AI solutions at Commonwealth Bank.",
+      "title": "Senior Data Scientist",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTMiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "20626694",
+        "description": "PM-Partners Group"
+      },
+      "bulletPoints": [
+        "Develop ETL/ELT pipelines across Azure and on-premises environments.",
+        "Build data models, dashboards and reporting solutions.",
+        "Apply SQL, Python and Azure technologies to deliver data insights."
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/7b06fcdd-ce2c-819e-fd7d-cf419daad245.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6286",
+            "description": "Database Development & Administration"
+          }
+        }
+      ],
+      "companyName": "PM-Partners Group",
+      "companyProfileStructuredDataId": 346820,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "346820",
+        "name": "PM-Partners Group"
+      },
+      "id": "95933608",
+      "isFeatured": false,
+      "listingDate": "2026-11-17T01:09:54Z",
+      "listingDateDisplay": "28d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-developer",
+      "salaryLabel": "Competitive",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "95933608",
+        "section": "MAIN",
+        "sectionRank": 102,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EXPIRES_SOON",
+          "label": "Expiring soon"
+        }
+      ],
+      "teaser": "We are seeking an experienced Payroll Data Developer to build data pipelines, reporting solutions and analytics using Azure, SQL and Python.",
+      "title": "Payroll Data Developer",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTQiCn0=",
+      "workTypes": [
+        "Contract/Temp"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "25200453",
+        "description": "City Facilities Management"
+      },
+      "bulletPoints": [
+        "Shape the future of AI across a leading Australian organisation",
+        "Build cutting-edge AI, ML and Copilot solutions at scale",
+        "Hybrid working model with modern cloud technologies"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/5a104f80-4533-4c6d-8f8a-d3802c38b60f.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6285",
+            "description": "Consultants"
+          }
+        }
+      ],
+      "companyName": "City Facilities Management",
+      "companyProfileStructuredDataId": 1912,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "1912",
+        "name": "City Facilities Management",
+        "companyId": "437197",
+        "companyUrl": "https://au.seek.com/companies/city-facilities-management-437197"
+      },
+      "id": "96014427",
+      "isFeatured": false,
+      "listingDate": "2026-11-20T03:29:50Z",
+      "listingDateDisplay": "25d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "Artificial-Intelligence-Engineer",
+      "salaryLabel": "Attractive salary package and 12% superannuation",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96014427",
+        "section": "MAIN",
+        "sectionRank": 103,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "tags": [
+        {
+          "type": "EXPIRES_SOON",
+          "label": "Expiring soon"
+        }
+      ],
+      "teaser": "Design and deliver enterprise AI solutions, machine learning models, and Copilot innovations that drive business transformation.",
+      "title": "Senior AI Engineer",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTUiCn0=",
+      "workTypes": [
+        "Contract/Temp"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "41355415",
+        "description": "NSW Department of Customer Service"
+      },
+      "bulletPoints": [],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/2d36f78a-0421-498e-a20c-ba8e6232d7b8.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6282",
+            "description": "Architects"
+          }
+        },
+        {
+          "classification": {
+            "id": "1210",
+            "description": "Government & Defence"
+          },
+          "subclassification": {
+            "id": "1411",
+            "description": "Government - State"
+          }
+        }
+      ],
+      "companyName": "NSW Department of Customer Service",
+      "companyProfileStructuredDataId": 6914,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "6914",
+        "name": "NSW Department of Customer Service",
+        "companyId": "753280",
+        "companyUrl": "https://au.seek.com/companies/nsw-department-of-customer-service-753280"
+      },
+      "id": "96128200",
+      "isFeatured": false,
+      "listingDate": "2026-11-25T22:04:22Z",
+      "listingDateDisplay": "19d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-architect",
+      "salaryLabel": "$129464.0k - $142665.0k p.a.",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96128200",
+        "section": "MAIN",
+        "sectionRank": 104,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Work as part of a collaborative environment across technology, digital and business teams to define and implement data architecture framework",
+      "title": "Senior Data Architect",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTYiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "43180675",
+        "description": "Hanwha Energy Australia Pty Ltd"
+      },
+      "bulletPoints": [
+        "Lead hyperscale data centre developments.",
+        "Work on innovative energy infrastructure projects.",
+        "Grow your career with Hanwha Energy Australia"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/8c89b0b3-5bb0-4c04-b250-cb6fd28897ab.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1209",
+            "description": "Engineering"
+          },
+          "subclassification": {
+            "id": "6028",
+            "description": "Electrical/Electronic Engineering"
+          }
+        }
+      ],
+      "companyName": "Hanwha Energy",
+      "companyProfileStructuredDataId": 712227,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "712227",
+        "name": "Hanwha Energy"
+      },
+      "id": "96059297",
+      "isFeatured": false,
+      "listingDate": "2026-11-23T07:41:19Z",
+      "listingDateDisplay": "22d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-centre-engineer",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96059297",
+        "section": "MAIN",
+        "sectionRank": 105,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Join Hanwha Energy Australia as a Data Centre Engineer, leading technical design and development of hyperscale data centres and power infrastructure.",
+      "title": "Data Centre Engineer",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTciCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "1",
+            "label": {
+              "text": "On-site"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "advertiser": {
+        "id": "36964043",
+        "description": "oOh!"
+      },
+      "bulletPoints": [],
+      "branding": {},
+      "classifications": [
+        {
+          "classification": {
+            "id": "1223",
+            "description": "Science & Technology"
+          },
+          "subclassification": {
+            "id": "6222",
+            "description": "Mathematics, Statistics & Information Sciences"
+          }
+        }
+      ],
+      "companyName": "oOh!media",
+      "companyProfileStructuredDataId": 23066,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "23066",
+        "name": "oOh!media",
+        "companyId": "861517",
+        "companyUrl": "https://au.seek.com/companies/oohmedia-861517"
+      },
+      "id": "96349094",
+      "isFeatured": false,
+      "listingDate": "2026-12-08T02:19:23Z",
+      "listingDateDisplay": "7d ago",
+      "locations": [
+        {
+          "label": "North Sydney, Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "North Sydney NSW 2060"
+            },
+            {
+              "contextualName": "All Sydney NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "data-scientist",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96349094",
+        "section": "MAIN",
+        "sectionRank": 106,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "We are looking for a Senior Data Scientist to join our team at oOh!media",
+      "title": "Senior Data Scientist (POS-131)",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTgiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "62658426",
+        "description": "Sestra People Pty Ltd"
+      },
+      "bulletPoints": [
+        "6 Month Contract with High Potential for Extension",
+        "Barangaroo, Sydney | Hybrid - Forward Deployed Senior/Principal Engineering role",
+        "Start a new contract in the new year!"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/7c87e2bb-fac1-4621-938e-d05b72a823ac.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6281",
+            "description": "Information & Communication Technology"
+          },
+          "subclassification": {
+            "id": "6285",
+            "description": "Consultants"
+          }
+        }
+      ],
+      "companyName": "Sestra People",
+      "companyProfileStructuredDataId": 715952,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "715952",
+        "name": "Sestra People"
+      },
+      "id": "96471001",
+      "isFeatured": false,
+      "listingDate": "2026-12-14T22:21:15Z",
+      "listingDateDisplay": "16h ago",
+      "locations": [
+        {
+          "label": "Barangaroo, Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "Barangaroo NSW 2000"
+            },
+            {
+              "contextualName": "All Sydney NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "Kubernetes-Engineer",
+      "salaryLabel": "$100 \u2013 $125 per hour",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96471001",
+        "section": "MAIN",
+        "sectionRank": 107,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Hands-on Principal AWS Engineer | EKS, Kubernetes & Application Modernisation | Sydney Hybrid | Immediate Start | Up to $1,000/day",
+      "title": "Senior-Principal Kubernetes Engineer - EKS",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMTkiCn0=",
+      "workTypes": [
+        "Contract/Temp"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "41355415",
+        "description": "NSW Department of Customer Service"
+      },
+      "bulletPoints": [],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/f024fa4c-ca4c-47af-c3b2-b633ff8a20b4.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1210",
+            "description": "Government & Defence"
+          },
+          "subclassification": {
+            "id": "1411",
+            "description": "Government - State"
+          }
+        }
+      ],
+      "companyName": "NSW Department of Customer Service",
+      "companyProfileStructuredDataId": 6914,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "6914",
+        "name": "NSW Department of Customer Service",
+        "companyId": "753280",
+        "companyUrl": "https://au.seek.com/companies/nsw-department-of-customer-service-753280"
+      },
+      "id": "96447577",
+      "isFeatured": false,
+      "listingDate": "2026-12-13T21:40:09Z",
+      "listingDateDisplay": "1d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "developer",
+      "salaryLabel": "$116981.0k - $129492.0k p.a.",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96447577",
+        "section": "MAIN",
+        "sectionRank": 108,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "0"
+        }
+      },
+      "teaser": "Deliver SAP Datasphere and Business Data Cloud reporting solutions, manage BAU incidents, resolve issues and support cloud-based data transformation.",
+      "title": "Developer, Reporting",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMjAiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "33327324",
+        "description": "Adecco"
+      },
+      "bulletPoints": [
+        "Play a vital role in driving the success of Adecco ADF Careers",
+        "Utilise the capabilities of MS Fabric platform to deliver data-driven solutions",
+        "Deliver insights aligned with the latest industry trends & emerging technologies"
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/495414d1-cd28-4857-99bd-54d279ebdd38.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "6076",
+            "description": "Consulting & Strategy"
+          },
+          "subclassification": {
+            "id": "6077",
+            "description": "Analysts"
+          }
+        }
+      ],
+      "companyName": "Adecco",
+      "companyProfileStructuredDataId": 3573,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "3573",
+        "name": "Adecco"
+      },
+      "id": "96208907",
+      "isFeatured": false,
+      "listingDate": "2026-11-30T21:40:40Z",
+      "listingDateDisplay": "14d ago",
+      "locations": [
+        {
+          "label": "Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "All Sydney NSW"
+            },
+            {
+              "contextualName": "New South Wales NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "business-intelligence-analyst",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96208907",
+        "section": "MAIN",
+        "sectionRank": 109,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "1"
+        }
+      },
+      "teaser": "Turn data into direction. Drive insights, shape strategy, and make an impact as our next Business Intelligence Specialist at ADF Careers!",
+      "title": "Business Intelligence Analyst",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMjEiCn0=",
+      "workTypes": [
+        "Full time"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    },
+    {
+      "advertiser": {
+        "id": "1211340",
+        "description": "Cochlear Limited."
+      },
+      "bulletPoints": [
+        "12 month fixed term contract role",
+        "Lead the development of software systems",
+        "Systems engineering, requirements, architecture and traceability experience."
+      ],
+      "branding": {
+        "serpLogoUrl": "https://bx-branding-gateway.cloud.seek.com.au/5a64ac75-d909-3cb4-4acd-f8ead970b3e3.1/jdpLogo"
+      },
+      "classifications": [
+        {
+          "classification": {
+            "id": "1209",
+            "description": "Engineering"
+          },
+          "subclassification": {
+            "id": "6040",
+            "description": "Systems Engineering"
+          }
+        }
+      ],
+      "companyName": "Cochlear",
+      "companyProfileStructuredDataId": 1193,
+      "displayStyle": {
+        "search": "sourcrProfile"
+      },
+      "displayType": "standard",
+      "employer": {
+        "id": "1193",
+        "name": "Cochlear",
+        "companyId": "433840",
+        "companyUrl": "https://au.seek.com/companies/cochlear-433840"
+      },
+      "id": "96471231",
+      "isFeatured": false,
+      "listingDate": "2026-12-14T22:39:27Z",
+      "listingDateDisplay": "16h ago",
+      "locations": [
+        {
+          "label": "Macquarie Park, Sydney NSW",
+          "countryCode": "AU",
+          "seoHierarchy": [
+            {
+              "contextualName": "Macquarie Park NSW 2113"
+            },
+            {
+              "contextualName": "All Sydney NSW"
+            }
+          ]
+        }
+      ],
+      "roleId": "systems-engineer",
+      "salaryLabel": "",
+      "solMetadata": {
+        "searchRequestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+        "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+        "jobId": "96471231",
+        "section": "MAIN",
+        "sectionRank": 110,
+        "jobAdType": "ORGANIC",
+        "tags": {
+          "mordor__flights": "mordor_1047",
+          "mordor__s": "4"
+        }
+      },
+      "tags": [
+        {
+          "type": "EARLY_APPLICANT",
+          "label": "Be an early applicant"
+        }
+      ],
+      "teaser": "Exciting 12-month fixed-term contract opportunity to lead software systems engineering, drive innovation and deliver life-changing hearing solutions a",
+      "title": "Senior Systems Engineer",
+      "tracking": "ewogICJ0b2tlbiI6ICJiNWI3OTc0YS1kYTAyLTRhODgtOGU0My1jYWFlYjhlOWU4NzdfMjIiCn0=",
+      "workTypes": [
+        "Contract/Temp"
+      ],
+      "workArrangements": {
+        "data": [
+          {
+            "id": "2",
+            "label": {
+              "text": "Hybrid"
+            }
+          }
+        ],
+        "displayText": "Hybrid"
+      }
+    }
+  ],
+  "totalCount": 648,
+  "info": {
+    "timeTaken": 56,
+    "source": "JobSearch-sm",
+    "experiment": "mordor_1047",
+    "newSince": 1797345754
+  },
+  "userQueryId": "API3761743052594571623",
+  "location": {
+    "description": "All Sydney NSW",
+    "locationDescription": "Sydney",
+    "type": "Location",
+    "whereId": "1000",
+    "localisedDescriptions": {
+      "en": {
+        "contextualName": "All Sydney NSW"
+      }
+    },
+    "isGranular": false,
+    "defaultDistanceKms": 50
+  },
+  "sortModes": [
+    {
+      "isActive": true,
+      "name": "Relevance",
+      "value": "KeywordRelevance"
+    },
+    {
+      "isActive": false,
+      "name": "Date",
+      "value": "ListedDate"
+    }
+  ],
+  "solMetadata": {
+    "requestToken": "a611662a-07d5-4b51-aab3-4f246c970043",
+    "token": "0~a611662a-07d5-4b51-aab3-4f246c970043",
+    "keywords": "data engineer",
+    "sortMode": "RELEVANCE",
+    "locations": [
+      "All Sydney NSW",
+      "seek-1000"
+    ],
+    "locationDistance": 50,
+    "pageSize": 22,
+    "pageNumber": 5,
+    "totalJobCount": 648,
+    "tags": {
+      "mordor:searchMarket": "UNIFIED_AU",
+      "mordor:result_count_rst": "346",
+      "mordor:result_count_vec": "33",
+      "mordor:rt": "48",
+      "mordor:count_vec": "33",
+      "mordor__flights": "mordor_1047",
+      "mordor:count_rst": "346",
+      "mordor:count_ir": "269",
+      "mordor:result_count_ir": "269"
+    }
+  },
+  "facets": {},
+  "searchParams": {
+    "keywords": "data engineer",
+    "where": "All Sydney NSW",
+    "page": "5",
+    "pagesize": "22",
+    "sitekey": "AU-Main",
+    "sourcesystem": "houston",
+    "locale": "en-AU"
+  }
+}
